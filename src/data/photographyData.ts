@@ -1,3 +1,9 @@
+import {
+  getResolvedPackagePrice,
+  isPromotionalPricingActive,
+  type PackageId,
+} from './pricingConfig';
+
 export interface PortfolioItem {
   id: string;
   title: string;
@@ -14,7 +20,7 @@ export interface PortfolioItem {
 }
 
 export interface PackageItem {
-  id: string;
+  id: PackageId;
   name: string;
   tagline: string;
   price: number;
@@ -133,13 +139,18 @@ export const PORTFOLIO_GALLERY: PortfolioItem[] = [
   }
 ];
 
-export const SERVICE_PACKAGES: PackageItem[] = [
+export function isPromoActiveNow(): boolean {
+  if (typeof __PROMO_EXPIRED_AT_BUILD__ !== 'undefined' && __PROMO_EXPIRED_AT_BUILD__) {
+    return false;
+  }
+  return isPromotionalPricingActive();
+}
+
+const BASE_SERVICE_PACKAGES: Omit<PackageItem, 'price' | 'originalPrice'>[] = [
   {
     id: 'express',
     name: 'Express 30-Minute Session',
     tagline: 'Ideal for quick solo portraits, simple headshots, or a fast couples shoot in 1 NYC spot.',
-    price: 150,
-    originalPrice: 225,
     duration: '30 Minutes',
     partySize: 'Up to 2 People',
     locationsCount: 1,
@@ -158,8 +169,6 @@ export const SERVICE_PACKAGES: PackageItem[] = [
     id: 'signature',
     name: 'Signature 1-Hour Session',
     tagline: 'Our most popular session for couples and individual portrait shoots.',
-    price: 225,
-    originalPrice: 325,
     duration: '60 Minutes (1 Hr Max)',
     partySize: 'Up to 2 People',
     locationsCount: 1,
@@ -179,8 +188,6 @@ export const SERVICE_PACKAGES: PackageItem[] = [
     id: 'deluxe',
     name: 'Deluxe 1-Hour Session',
     tagline: 'Full session with more edits for a complete gallery of memories.',
-    price: 275,
-    originalPrice: 400,
     duration: '60 Minutes (1 Hr Max)',
     partySize: 'Up to 2 People',
     locationsCount: 1,
@@ -196,6 +203,15 @@ export const SERVICE_PACKAGES: PackageItem[] = [
     ]
   }
 ];
+
+export function getServicePackages(promoActive: boolean): PackageItem[] {
+  return BASE_SERVICE_PACKAGES.map((pkg) => ({
+    ...pkg,
+    ...getResolvedPackagePrice(pkg.id, promoActive),
+  }));
+}
+
+export const SERVICE_PACKAGES: PackageItem[] = getServicePackages(isPromoActiveNow());
 
 export const TESTIMONIALS: TestimonialItem[] = [
   {

@@ -1,5 +1,6 @@
-import React from 'react';
-import { SERVICE_PACKAGES } from '../data/photographyData';
+import React, { useEffect, useState } from 'react';
+import { getServicePackages, isPromoActiveNow } from '../data/photographyData';
+import { PROMO_END_TIMESTAMP } from '../data/pricingConfig';
 import { Sparkles, Clock, Users, Layers, CheckCircle2, ArrowRight, ShieldCheck } from 'lucide-react';
 
 interface PackageCalculatorProps {
@@ -7,6 +8,34 @@ interface PackageCalculatorProps {
 }
 
 export const PackageCalculator: React.FC<PackageCalculatorProps> = ({ onOpenBooking }) => {
+  const [promoActive, setPromoActive] = useState<boolean>(() => isPromoActiveNow());
+
+  useEffect(() => {
+    if (!promoActive) return;
+
+    const MAX_TIMEOUT_MS = 2_147_483_647;
+    let timerId: number;
+
+    const scheduleCheck = () => {
+      const remaining = PROMO_END_TIMESTAMP - Date.now();
+      if (remaining <= 0 || !isPromoActiveNow()) {
+        setPromoActive(false);
+        return;
+      }
+      timerId = window.setTimeout(scheduleCheck, Math.min(remaining, MAX_TIMEOUT_MS));
+    };
+
+    const initialRemaining = PROMO_END_TIMESTAMP - Date.now();
+    timerId = window.setTimeout(
+      scheduleCheck,
+      Math.max(0, Math.min(initialRemaining, MAX_TIMEOUT_MS)),
+    );
+
+    return () => window.clearTimeout(timerId);
+  }, [promoActive]);
+
+  const packages = getServicePackages(promoActive);
+
   return (
     <section id="packages" className="py-24 bg-white relative overflow-hidden border-t border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -15,7 +44,7 @@ export const PackageCalculator: React.FC<PackageCalculatorProps> = ({ onOpenBook
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-800 text-xs font-bold uppercase tracking-wider shadow-sm">
             <Sparkles className="w-4 h-4 text-amber-600" />
-            <span>Discounted Packages • Limited Time Offer</span>
+            <span>{promoActive ? 'Discounted Packages • Limited Time Offer' : 'NYC Session Packages'}</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-serif text-slate-900 tracking-tight">
             Transparent, All-Inclusive <span className="text-gradient-amber italic font-normal">Pricing</span>
@@ -27,7 +56,7 @@ export const PackageCalculator: React.FC<PackageCalculatorProps> = ({ onOpenBook
 
         {/* Standard Package Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-14">
-          {SERVICE_PACKAGES.map((pkg) => {
+          {packages.map((pkg) => {
             const savings = pkg.originalPrice ? pkg.originalPrice - pkg.price : 0;
 
             return (
