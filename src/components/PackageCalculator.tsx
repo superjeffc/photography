@@ -50,7 +50,7 @@ export const PackageCalculator: React.FC<PackageCalculatorProps> = ({ onOpenBook
             Transparent, All-Inclusive <span className="text-gradient-amber italic font-normal">Pricing</span>
           </h2>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-            <strong>Every photo taken during your session is yours.</strong> You will receive all high-resolution original photos delivered <strong>same-day</strong>. Then, simply choose your favorites from the gallery for personalized touch-up edits!
+            <strong>Every photo taken during your session is yours.</strong> You will receive all high-resolution original photos delivered <strong>same-day</strong>. Then, simply choose your favorites from the gallery for personalized touch-up edits, delivered <strong>within 7 days</strong>!
           </p>
         </div>
 
@@ -150,7 +150,7 @@ export const PackageCalculator: React.FC<PackageCalculatorProps> = ({ onOpenBook
             <div className="space-y-1 text-xs sm:text-sm">
               <h3 className="font-bold text-slate-900 font-serif text-sm">All Originals + Same-Day Delivery</h3>
               <p className="text-slate-600 leading-relaxed text-xs">
-                Receive <strong>all original high-resolution photos</strong> taken during your shoot <strong>the very same day</strong>. Then select your favorites for personalized touch-ups!
+                Receive <strong>all original high-resolution photos</strong> taken during your shoot <strong>the very same day</strong>. Then select your favorites for personalized touch-ups, delivered <strong>within 7 days</strong>!
               </p>
             </div>
           </div>
@@ -174,9 +174,9 @@ export const PackageCalculator: React.FC<PackageCalculatorProps> = ({ onOpenBook
               <ShieldCheck className="w-5 h-5" />
             </div>
             <div className="space-y-1 text-xs sm:text-sm">
-              <h3 className="font-bold text-slate-900 font-serif text-sm">Flexible Rescheduling</h3>
+              <h3 className="font-bold text-slate-900 font-serif text-sm">Deposit &amp; Rescheduling</h3>
               <p className="text-slate-600 leading-relaxed text-xs">
-                All bookings and session deposits are <strong>non-refundable</strong> once confirmed. We offer <strong>flexible rescheduling</strong> in the event of inclement weather or with 48 hours notice.
+                A <strong>$100 non-refundable deposit</strong> reserves your date and time. We offer <strong>flexible rescheduling</strong> in the event of inclement weather or with 48 hours notice.
               </p>
             </div>
           </div>

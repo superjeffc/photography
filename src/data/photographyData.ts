@@ -161,7 +161,7 @@ const BASE_SERVICE_PACKAGES: Omit<PackageItem, 'price' | 'originalPrice'>[] = [
       'Up to 2 People Included',
       'All Original Photos Included (~75–125)',
       '33 MP Ultra-High Resolution (Print-Ready)',
-      '5 Touch-Up Edits',
+      '5 Touch-Up Edits (7-Day Turnaround)',
       'Same-Day Original Photo Delivery'
     ]
   },
@@ -180,7 +180,7 @@ const BASE_SERVICE_PACKAGES: Omit<PackageItem, 'price' | 'originalPrice'>[] = [
       'Up to 2 People Included',
       'All Original Photos Included (~150–250)',
       '33 MP Ultra-High Resolution (Print-Ready)',
-      '10 Touch-Up Edits',
+      '10 Touch-Up Edits (7-Day Turnaround)',
       'Same-Day Original Photo Delivery'
     ]
   },
@@ -198,7 +198,7 @@ const BASE_SERVICE_PACKAGES: Omit<PackageItem, 'price' | 'originalPrice'>[] = [
       'Up to 2 People Included',
       'All Original Photos Included (~150–250)',
       '33 MP Ultra-High Resolution (Print-Ready)',
-      '20 Touch-Up Edits',
+      '20 Touch-Up Edits (7-Day Turnaround)',
       'Same-Day Original Photo Delivery'
     ]
   }
@@ -250,12 +250,12 @@ export const FAQS: FaqItem[] = [
   {
     category: 'weather',
     question: 'What happens if it rains on our scheduled shoot day?',
-    answer: 'If rain or inclement weather is forecasted on your scheduled shoot date, we will gladly reschedule your session to a clear backup date or time during your stay. All packages and retainer bookings are non-refundable.'
+    answer: 'If rain or inclement weather is forecasted on your scheduled shoot date, we will gladly reschedule your session to a clear backup date or time during your stay. All packages and the $100 booking deposit are non-refundable.'
   },
   {
     category: 'booking',
-    question: 'What is your cancellation and refund policy?',
-    answer: 'All session fees and deposits are non-refundable once booked, as that time slot is reserved exclusively for you. If your travel plans change or unexpected circumstances arise, we offer flexible rescheduling with at least 48 hours notice (or complimentary rescheduling in the event of inclement weather).'
+    question: 'What is your deposit, cancellation, and refund policy?',
+    answer: 'A $100 non-refundable deposit officially reserves your date and time, as that time slot is held exclusively for you. All session fees and deposits are non-refundable once booked. If your travel plans change or unexpected circumstances arise, we offer flexible rescheduling with at least 48 hours notice (or complimentary rescheduling in the event of inclement weather).'
   },
   {
     category: 'locations',
@@ -270,7 +270,7 @@ export const FAQS: FaqItem[] = [
   {
     category: 'delivery',
     question: 'How and when will I receive my photos?',
-    answer: 'Because we shoot dual RAW + JPG on a 33-megapixel full-frame Sony camera, you will receive full access to your private online gallery containing ALL original, full-resolution photos the very same day! Each photo is captured in ultra-crisp 33 MP detail (perfect for large wall prints and canvases). You can download all your shots immediately and select your favorites for custom touch-up editing.'
+    answer: 'Because we shoot dual RAW + JPG on a 33-megapixel full-frame Sony camera, you will receive full access to your private online gallery containing ALL original, full-resolution photos the very same day! Each photo is captured in ultra-crisp 33 MP detail (perfect for large wall prints and canvases). You can download all your shots immediately and select your favorites for custom touch-up editing, delivered within 7 days after you make your selections.'
   },
   {
     category: 'locations',

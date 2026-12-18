@@ -321,7 +321,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                   Jeff guarantees a personal reply & route plan within 24 hours.
                 </p>
                 <p className="text-[10.5px] text-slate-400">
-                  Confirmed bookings are non-refundable. Flexible rescheduling is available for rain or with 48 hours notice.
+                  A $100 non-refundable deposit reserves your date and time. Flexible rescheduling is available for rain or with 48 hours notice.
                 </p>
               </div>
 
@@ -371,7 +371,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
               </div>
               <div className="flex justify-between border-b border-slate-200 pb-2">
                 <span className="text-slate-500">Booking Policy:</span>
-                <span className="font-semibold text-amber-900">Non-refundable (flexible rescheduling)</span>
+                <span className="font-semibold text-amber-900">$100 non-refundable deposit (flexible rescheduling)</span>
               </div>
               <div className="flex justify-between">
                 <span className="text-slate-500">Response Guaranteed:</span>
