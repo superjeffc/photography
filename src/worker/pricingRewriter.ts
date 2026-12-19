@@ -101,7 +101,7 @@ export function rewriteHtmlToRegularPricing(response: Response): Response {
   const headers = new Headers(response.headers);
   headers.delete('content-length');
   headers.delete('etag');
-  headers.set('cache-control', 'public, max-age=0, must-revalidate');
+  headers.set('cache-control', 'no-cache');
 
   const baseResponse = new Response(response.body, {
     status: response.status,
