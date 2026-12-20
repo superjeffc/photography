@@ -176,7 +176,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                   <span>Instant Availability & Booking Inquiry</span>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-600">
-                  Fill out the form below to lock in your preferred date for your NYC photo session.
+                  Fill out the form below to check availability and share details for your NYC photo session.
                 </p>
                 {selectedPackage && (
                   <div className="pt-0.5">
@@ -385,7 +385,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
 
               <div className="space-y-2">
                 <span className="text-xs font-mono text-amber-700 uppercase tracking-widest block font-bold">
-                  Inquiry Confirmed • Reference {inquiryId}
+                  Inquiry Received • Reference {inquiryId}
                 </span>
                 <h3 id="booking-modal-title" className="text-2xl sm:text-3xl font-serif font-bold text-slate-900">
                   Thank You, {formData.name}!
