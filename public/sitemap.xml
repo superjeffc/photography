@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://photography.superjeffc.com/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -35,6 +35,16 @@
       <image:loc>https://photography.superjeffc.com/images/chinatown2.webp</image:loc>
       <image:title>Historic Doyers Street Chinatown NYC Photography</image:title>
       <image:caption>Environmental portrait captured in historic Chinatown, New York City.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://photography.superjeffc.com/images/hong-kong1.webp</image:loc>
+      <image:title>Golden Hour Coastal Overlook Portrait in Hong Kong</image:title>
+      <image:caption>Golden hour coastal overlook portrait in Hong Kong by Jeff Chan Photography.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://photography.superjeffc.com/images/hong-kong2.webp</image:loc>
+      <image:title>Heritage Stone Steps Portrait in Hong Kong</image:title>
+      <image:caption>Candid portrait seated on historic granite steps in front of an iron folding gate in Hong Kong by Jeff Chan Photography.</image:caption>
     </image:image>
   </url>
 </urlset>

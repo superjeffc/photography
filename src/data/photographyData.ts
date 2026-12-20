@@ -136,6 +136,34 @@ export const PORTFOLIO_GALLERY: PortfolioItem[] = [
     gear: 'Sony A7C II + FE 24-50mm f/2.8 G',
     settings: '1/1000s @ f/2.8, ISO 100',
     story: 'A serene twilight session along the restored industrial gantries and East River wooden promenade at Gantry Plaza State Park.'
+  },
+  {
+    id: 'p6',
+    title: 'Golden Hour Coastal Overlook',
+    client: 'Travel Portrait',
+    locationId: 'hong-kong',
+    locationName: 'Hong Kong',
+    category: 'portraits',
+    categoryLabel: 'Solo Portraits',
+    image: '/images/hong-kong1.webp',
+    fullResImage: 'https://assets.superjeffc.com/apps/hong-kong1.jpg',
+    gear: 'Sony A7C II + FE 24-50mm f/2.8 G',
+    settings: '37mm, Golden Hour',
+    story: 'Golden hour overlook above the harbor and coastal bay in Hong Kong, framed by hillside greenery as the evening sun warms the horizon.'
+  },
+  {
+    id: 'p7',
+    title: 'Heritage Stone Steps Portrait',
+    client: 'Travel Portrait',
+    locationId: 'hong-kong',
+    locationName: 'Hong Kong',
+    category: 'portraits',
+    categoryLabel: 'Solo Portraits',
+    image: '/images/hong-kong2.webp',
+    fullResImage: 'https://assets.superjeffc.com/apps/hong-kong2.jpg',
+    gear: 'Sony A7C II + FE 24-50mm f/2.8 G',
+    settings: '1/125s @ f/2.8, ISO 800',
+    story: 'Candid portrait seated on weathered granite steps framed by classic stone pillars and a black collapsible iron gate with warm interior light.'
   }
 ];
 
