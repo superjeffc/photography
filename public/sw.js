@@ -1,8 +1,10 @@
-const CACHE_NAME = 'superjeffc-photography-v1';
+const CACHE_NAME = 'superjeffc-photography-v2';
 const APP_SHELL = [
   '/',
   '/site.webmanifest',
   '/favicon.svg',
+  '/favicon-96x96.png',
+  '/favicon.ico',
   '/icon-192.png',
   '/icon-512.png',
   '/apple-touch-icon.png',

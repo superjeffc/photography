@@ -1,3 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200"><rect width="200" height="200" fill="url('#gradient')"></rect><defs><linearGradient id="SvgjsLinearGradient1006" gradientTransform="rotate(45 0.5 0.5)"><stop offset="0%" stop-color="#ffffff"></stop><stop offset="100%" stop-color="#ffffff"></stop></linearGradient></defs><g><g fill="#0099ff" transform="matrix(12.487804878048781,0,0,12.487804878048781,34.3776819095379,187.5412280966596)" stroke="#ec7313" stroke-width="0"><path d="M6.74-4.46L6.74-14.22L10.16-14.22L10.16-4.46Q10.16-3.11 9.53-2.04Q8.90-0.98 7.77-0.39Q6.64 0.20 5.25 0.20L5.25 0.20Q2.93 0.20 1.64-0.98Q0.35-2.15 0.35-4.30L0.35-4.30L3.79-4.30Q3.79-3.32 4.13-2.88Q4.46-2.44 5.25-2.44L5.25-2.44Q5.97-2.44 6.35-2.97Q6.74-3.51 6.74-4.46L6.74-4.46Z"></path></g></g></svg><style>@media (prefers-color-scheme: light) { :root { filter: none; } }
-@media (prefers-color-scheme: dark) { :root { filter: none; } }
-</style></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="goldenBg" x1="0.08" y1="0" x2="0.92" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="46%" stop-color="#e58808"/>
+      <stop offset="80%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="22%" cy="14%" r="65%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ivoryCam" x1="0" y1="0" x2="0.18" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#fdfbf7"/>
+      <stop offset="100%" stop-color="#f4ece0"/>
+    </linearGradient>
+    <radialGradient id="apertureLight" cx="44%" cy="40%" r="64%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="38%" stop-color="#fde047"/>
+      <stop offset="76%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+    <clipPath id="lensClip">
+      <circle cx="256" cy="278" r="86"/>
+    </clipPath>
+  </defs>
+
+  <!-- Golden-Hour Amber Badge -->
+  <rect width="512" height="512" rx="116" fill="url(#goldenBg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#sunGlow)"/>
+  <rect x="8" y="8" width="496" height="496" rx="108" fill="none" stroke="#fef3c7" stroke-opacity="0.32" stroke-width="5"/>
+
+  <!-- Editorial Viewfinder Corner Brackets -->
+  <g stroke="#fffbeb" stroke-opacity="0.72" stroke-width="11" stroke-linecap="round" fill="none">
+    <path d="M 56 102 L 56 72 Q 56 56 72 56 L 102 56"/>
+    <path d="M 410 56 L 440 56 Q 456 56 456 72 L 456 102"/>
+    <path d="M 56 410 L 56 440 Q 56 456 72 456 L 102 456"/>
+    <path d="M 410 456 L 440 456 Q 456 456 456 440 L 456 410"/>
+  </g>
+
+  <!-- Subtle Grounding Shadow Under Camera -->
+  <g transform="translate(0, 10)" opacity="0.24">
+    <rect x="104" y="130" width="52" height="22" rx="10" fill="#451a03"/>
+    <path d="M 102 158 L 176 158 L 198 118 Q 206 104 224 104 L 288 104 Q 306 104 314 118 L 336 158 L 410 158 Q 444 158 444 192 L 444 364 Q 444 398 410 398 L 102 398 Q 68 398 68 364 L 68 192 Q 68 158 102 158 Z" fill="#451a03"/>
+  </g>
+
+  <!-- Precision Shutter Release Button -->
+  <rect x="104" y="130" width="52" height="22" rx="10" fill="#ffffff"/>
+
+  <!-- Full-Frame Mirrorless Camera Silhouette -->
+  <path d="M 102 158 L 176 158 L 198 118 Q 206 104 224 104 L 288 104 Q 306 104 314 118 L 336 158 L 410 158 Q 444 158 444 192 L 444 364 Q 444 398 410 398 L 102 398 Q 68 398 68 364 L 68 192 Q 68 158 102 158 Z" fill="url(#ivoryCam)"/>
+
+  <!-- Top EVF Accent & Autofocus Indicator -->
+  <rect x="228" y="126" width="56" height="11" rx="5.5" fill="#d97706" fill-opacity="0.52"/>
+  <circle cx="394" cy="204" r="14" fill="#d97706"/>
+  <circle cx="394" cy="204" r="5" fill="#fef3c7"/>
+
+  <!-- Deep Obsidian Lens Barrel -->
+  <circle cx="256" cy="278" r="106" fill="#0f172a"/>
+  <circle cx="256" cy="278" r="93" fill="none" stroke="#fbbf24" stroke-opacity="0.76" stroke-width="5"/>
+
+  <!-- 6-Blade Hexagonal Aperture & Golden-Hour Light Core -->
+  <g clip-path="url(#lensClip)">
+    <circle cx="256" cy="278" r="86" fill="#0f172a"/>
+    <path d="M 285.73 304.77 L 273.52 362.20 A 86 86 0 0 1 191.84 335.27 Z" fill="#161f32" stroke="#f59e0b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M 247.68 317.13 L 191.84 335.27 A 86 86 0 0 1 174.32 251.07 Z" fill="#161f32" stroke="#f59e0b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M 217.96 290.36 L 174.32 251.07 A 86 86 0 0 1 238.48 193.80 Z" fill="#161f32" stroke="#f59e0b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M 226.27 251.23 L 238.48 193.80 A 86 86 0 0 1 320.16 220.73 Z" fill="#161f32" stroke="#f59e0b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M 264.32 238.87 L 320.16 220.73 A 86 86 0 0 1 337.68 304.93 Z" fill="#161f32" stroke="#f59e0b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M 294.04 265.64 L 337.68 304.93 A 86 86 0 0 1 273.52 362.20 Z" fill="#161f32" stroke="#f59e0b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M 294.04 265.64 L 285.73 304.77 L 247.68 317.13 L 217.96 290.36 L 226.27 251.23 L 264.32 238.87 Z" fill="url(#apertureLight)"/>
+    <!-- Multi-Coated Optical Glass Reflections -->
+    <path d="M 204 232 A 64 64 0 0 1 288 218" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="6.5" stroke-linecap="round"/>
+    <circle cx="294" cy="242" r="7.5" fill="#ffffff" fill-opacity="0.9"/>
+    <circle cx="228" cy="312" r="4.5" fill="#fde68a" fill-opacity="0.65"/>
+  </g>
+</svg>
