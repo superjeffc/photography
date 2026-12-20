@@ -1,5 +1,5 @@
 import React from 'react';
-import { Camera, MapPin, ArrowUp } from 'lucide-react';
+import { MapPin, ArrowUp } from 'lucide-react';
 import { ProtectedEmail, ProtectedPhone } from './ProtectedContact';
 
 interface FooterProps {
@@ -19,9 +19,15 @@ export const Footer: React.FC<FooterProps> = () => {
           {/* Brand Col */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-amber-400 flex items-center justify-center text-white font-bold gold-glow">
-                <Camera className="w-5 h-5 stroke-[2.5]" />
-              </div>
+              <img
+                src="/favicon.svg?v=2"
+                alt=""
+                aria-hidden="true"
+                width={40}
+                height={40}
+                loading="lazy"
+                className="w-10 h-10 rounded-[22.65%] shadow-md gold-glow shrink-0"
+              />
               <span className="font-sans font-extrabold text-xl tracking-tight text-slate-900">
                 SuperJeffC <span className="font-semibold text-slate-700">Photography</span>
               </span>
