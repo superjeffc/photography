@@ -311,7 +311,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                   className="w-full py-4 rounded-xl bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 text-slate-950 font-extrabold text-sm uppercase tracking-wider shadow-xl gold-glow hover:scale-[1.01] transition-transform flex items-center justify-center gap-2 disabled:opacity-75"
                 >
                   <Send className="w-4 h-4 fill-slate-950" />
-                  {submitting ? 'Sending Inquiry...' : 'Submit Inquiry & Reserve Spot'}
+                  {submitting ? 'Sending Inquiry...' : 'Submit Inquiry'}
                 </button>
               </div>
 
