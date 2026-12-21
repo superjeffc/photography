@@ -1,4 +1,4 @@
-const CACHE_NAME = 'superjeffc-photography-v2';
+const CACHE_NAME = 'superjeffc-photography-v3';
 const APP_SHELL = [
   '/',
   '/site.webmanifest',

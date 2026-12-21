@@ -47,7 +47,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
             />
             <div className="flex flex-col justify-center min-w-0">
               <span className="font-sans font-extrabold text-base sm:text-lg xl:text-xl tracking-tight text-slate-900 group-hover:text-amber-600 transition-colors whitespace-nowrap">
-                SuperJeffC <span className="font-semibold text-slate-700 group-hover:text-amber-600/90 transition-colors">Photography</span>
+                Jeff Chan <span className="font-semibold text-slate-700 group-hover:text-amber-600/90 transition-colors">Photography</span>
               </span>
             </div>
           </a>

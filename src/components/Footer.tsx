@@ -29,7 +29,7 @@ export const Footer: React.FC<FooterProps> = () => {
                 className="w-10 h-10 rounded-[22.65%] shadow-md gold-glow shrink-0"
               />
               <span className="font-sans font-extrabold text-xl tracking-tight text-slate-900">
-                SuperJeffC <span className="font-semibold text-slate-700">Photography</span>
+                Jeff Chan <span className="font-semibold text-slate-700">Photography</span>
               </span>
             </div>
           </div>
@@ -66,7 +66,7 @@ export const Footer: React.FC<FooterProps> = () => {
 
         {/* Bottom Bar */}
         <div className="pt-12 mt-12 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-          <p>© {new Date().getFullYear()} SuperJeffC Photography NYC. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Jeff Chan Photography. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <button onClick={scrollToTop} className="flex items-center gap-1.5 text-amber-700 hover:text-amber-800 font-semibold">
               Back to Top <ArrowUp className="w-3.5 h-3.5" />
